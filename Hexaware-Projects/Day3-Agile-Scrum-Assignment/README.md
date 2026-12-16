@@ -15,5 +15,5 @@
 ## Set 3 – Hospital Appointment Booking Application (`HAB`)
 - **Full Assignment Solution (Tasks 1–6):** [Set3_Assignment_Solution.md](./Hospital-Appointment-Booking/Assignment_Solution.md)
 - **DoR / DoD Checklist (6+6 Items):** [DoR_and_DoD.md](./Hospital-Appointment-Booking/DoR_and_DoD.md)
-- **JIRA Backlog Import CSV:** [Set3_jira_import.csv](./Hospital-Appointment-Booking/Set3_jira_import.csv)
+- **JIRA Backlog Import CSV:** [jira_import.csv](./Hospital-Appointment-Booking/Set3_jira_import.csv)
 - **JIRA Board & Backlog Screenshots:** Add screenshots to `Hospital-Appointment-Booking/screenshots/`
