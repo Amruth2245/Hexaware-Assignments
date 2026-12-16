@@ -1,6 +1,6 @@
 # Set 3 – Hospital Appointment Desk
 
-**Source Code:** [set3_hospital_desk.py](./set3_hospital_desk.py)
+**Source Code:** [hospital_desk.py](./hospital_desk.py)
 
 ---
 
