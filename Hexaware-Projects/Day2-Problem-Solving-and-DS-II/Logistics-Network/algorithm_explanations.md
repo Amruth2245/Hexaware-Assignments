@@ -1,4 +1,4 @@
-# Algorithm Explanations – Set 3 (Logistics Network and Delivery Windows)
+# Algorithm Explanations – (Logistics Network and Delivery Windows)
 
 1. **Hub Codes BST (Height & Sorted Input):**
    - Balanced insertion order `['MAA', 'DEL', 'BLR', 'HYD', 'BOM', 'CCU', 'PNQ']` gave height **4**.
