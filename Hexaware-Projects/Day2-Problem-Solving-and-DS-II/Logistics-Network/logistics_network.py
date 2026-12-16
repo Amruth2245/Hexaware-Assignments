@@ -1,4 +1,4 @@
-"""Day 2 - Set 3: Logistics Network and Delivery Windows."""
+"""Day 2 - Logistics Network and Delivery Windows."""
 
 from collections import deque
 import re
