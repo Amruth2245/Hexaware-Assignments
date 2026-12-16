@@ -1,6 +1,6 @@
-# Test Cases & Sample Output – Set 2 (Insurance Claims Processing)
+# Test Cases & Sample Output – (Insurance Claims Processing)
 
-## Edge-Case Test Cases Covered in `set2_insurance_claims.py`
+## Edge-Case Test Cases Covered in `insurance_claims.py`
 - **Empty Input:**
   - Empty `ClaimBST` → `traversals()` returns `([], [], [])`, `search(1)` returns `False`.
   - Empty claims list → `find_near_duplicate_claims([])` returns `[]`.
