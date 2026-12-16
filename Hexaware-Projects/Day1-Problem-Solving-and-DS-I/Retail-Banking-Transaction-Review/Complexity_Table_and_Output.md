@@ -1,6 +1,6 @@
 # Set 2 – Retail Banking Transaction Review
 
-**Source Code:** [set2_retail_banking.py](./set2_retail_banking.py)
+**Source Code:** [retail_banking.py](./retail_banking.py)
 
 ---
 
