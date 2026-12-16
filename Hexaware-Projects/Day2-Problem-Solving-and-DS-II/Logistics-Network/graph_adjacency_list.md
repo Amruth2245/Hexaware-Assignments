@@ -1,4 +1,4 @@
-# Graph Adjacency List & Diagram – Set 3 (Logistics Network)
+# Graph Adjacency List & Diagram – (Logistics Network)
 
 ## Adjacency List (Central Depot + 10 Hubs)
 
