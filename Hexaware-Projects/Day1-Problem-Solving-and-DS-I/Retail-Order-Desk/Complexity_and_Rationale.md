@@ -1,6 +1,6 @@
 # Set 1 – Retail Order Desk
 
-**Source Code:** [set1_retail_order_desk.py](./set1_retail_order_desk.py)  
+**Source Code:** [retail_order_desk.py](./retail_order_desk.py)  
 **Dataset:** [orders.csv](./orders.csv) (50,000 records)
 
 ---
