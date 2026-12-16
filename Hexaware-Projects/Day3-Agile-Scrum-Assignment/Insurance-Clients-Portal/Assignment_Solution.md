@@ -1,4 +1,4 @@
-# Set 2 – Insurance Claims Portal
+# Insurance Claims Portal
 
 **Business Scenario:** An insurer is building a self-service portal where customers lodge claims, upload documents and track settlement status.
 
