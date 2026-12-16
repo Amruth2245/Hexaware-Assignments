@@ -1,4 +1,4 @@
-# Complexity Table – Set 2 (Insurance Claims Processing)
+# Complexity Table – (Insurance Claims Processing)
 
 | Task | Solution / Pattern | Time Complexity | Space Complexity |
 |---|---|---|---|
