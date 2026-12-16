@@ -1,4 +1,4 @@
-"""Day 2 - Set 2: Insurance Claims Processing."""
+"""Day 2 - Insurance Claims Processing."""
 
 from collections import deque
 
