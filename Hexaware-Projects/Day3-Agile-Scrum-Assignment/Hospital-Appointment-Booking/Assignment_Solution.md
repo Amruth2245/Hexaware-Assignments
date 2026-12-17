@@ -1,4 +1,4 @@
-# Set 3 – Hospital Appointment Booking Application
+# Hospital Appointment Booking Application
 
 **Business Scenario:** A hospital group wants a mobile application for booking, rescheduling and cancelling doctor appointments, with reminder notifications.
 
