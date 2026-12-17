@@ -1,4 +1,4 @@
-# Set 1 – Online Grocery Delivery Application
+# Online Grocery Delivery Application
 
 **Business Scenario:** A regional supermarket chain is launching a grocery ordering and home-delivery application. Management wants an estimated, prioritised backlog before the first sprint begins.
 
